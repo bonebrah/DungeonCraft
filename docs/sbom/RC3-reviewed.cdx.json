@@ -1,0 +1,1218 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "rc3",
+      "name": "Dungeon Craft release materials",
+      "version": "RC3"
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "editor",
+      "type": "application",
+      "name": "Dungeon Craft editor",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Distributed Windows x86 executable. GPL applies to Dungeon Craft code. Selected third-party objects retain their own terms."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/README.md"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/docs/foss/EDITOR_NOTICES.md"
+        },
+        {
+          "name": "dungeoncraft:shippedPath",
+          "value": "Portable/Editor/DungeonCraftEditor.exe"
+        }
+      ],
+      "version": "RC3",
+      "licenses": [
+        {
+          "expression": "GPL-2.0-or-later"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fa9ab6a37aaeddde7941ceaa9469844a17c91a578bd076a8d3e7c3ee8c276d53"
+        }
+      ]
+    },
+    {
+      "bom-ref": "player",
+      "type": "application",
+      "name": "Dungeon Craft player",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Distributed Windows x86 executable. GPL applies to Dungeon Craft code. Selected third-party objects retain their own terms."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/README.md"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/docs/foss/OPEN_PLAYER_NOTICES.md"
+        },
+        {
+          "name": "dungeoncraft:shippedPath",
+          "value": "Portable/Designs/The Hollow Crypt.dsn/DungeonCraft.exe"
+        },
+        {
+          "name": "dungeoncraft:shippedPath",
+          "value": "Portable/Editor/TemplateDesign.dsn/DungeonCraft.exe"
+        },
+        {
+          "name": "dungeoncraft:shippedPath",
+          "value": "Portable/Games/Classic/HollowCrypt.exe"
+        },
+        {
+          "name": "dungeoncraft:shippedPath",
+          "value": "Portable/Games/Expanded/HollowCrypt.exe"
+        }
+      ],
+      "version": "RC3",
+      "licenses": [
+        {
+          "expression": "GPL-2.0-or-later"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "63b66ec52634b6109b2f4b76301cbb73ffcb14956eed61c584a2bb7b78282355"
+        }
+      ]
+    },
+    {
+      "bom-ref": "regex",
+      "type": "library",
+      "name": "GNU regex",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Bundled shared code"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/src/Shared/regexp.cpp"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/docs/foss/OPEN_PLAYER_NOTICES.md"
+        }
+      ],
+      "version": "0.12",
+      "licenses": [
+        {
+          "expression": "LGPL-2.0-or-later"
+        }
+      ]
+    },
+    {
+      "bom-ref": "mt",
+      "type": "library",
+      "name": "MT19937 (Shawn Cokus recoding)",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Bundled shared code. Retain the original notification request."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/src/Shared/Globals.cpp"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/docs/foss/OPEN_PLAYER_NOTICES.md"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "LGPL-2.0-or-later"
+        }
+      ]
+    },
+    {
+      "bom-ref": "json",
+      "type": "library",
+      "name": "JSON for Modern C++",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Bundled header used by MessageMap. MIT is the primary grant; individual sections have their own terms. See source-components entries."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/src/Shared/json.hpp"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/src/Shared/MessageMap.cpp"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/docs/foss/OPEN_PLAYER_NOTICES.md"
+        }
+      ],
+      "version": "3.9.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vendor-source",
+      "type": "data",
+      "name": "Selected vendor and embedded source",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Corresponding-source scope. Edges denote archived source or attribution, independent of binary reachability."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/target-runtime-closure.json"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/BUILD-DEPENDENCIES.md"
+        }
+      ]
+    },
+    {
+      "bom-ref": "json-source",
+      "type": "library",
+      "name": "JSON nested source material",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Source-only enumeration; exact linked subroutines are not inferred."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/src/Shared/json.hpp"
+        }
+      ],
+      "version": "3.9.1"
+    },
+    {
+      "bom-ref": "grisu",
+      "type": "library",
+      "name": "Grisu2 (Florian Loitsch)",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Attribution in the bundled JSON header. See the source-audit findings for grants and notice coverage."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/src/Shared/json.hpp"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ]
+    },
+    {
+      "bom-ref": "utf8",
+      "type": "library",
+      "name": "UTF-8 DFA decoder (Bjoern Hoehrmann)",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Attribution in the bundled JSON header. See the source-audit findings for grants and notice coverage."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/src/Shared/json.hpp"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/JSON-UTF8.txt"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hedley",
+      "type": "library",
+      "name": "Hedley (Evan Nemerson)",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Attribution in the bundled JSON header. See the source-audit findings for grants and notice coverage."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/src/Shared/json.hpp"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "CC0-1.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "range",
+      "type": "library",
+      "name": "range-v3 helper fragments (Eric Niebler)",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Attribution in the bundled JSON header. See the source-audit findings for grants and notice coverage."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/src/Shared/json.hpp"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/RANGE-V3.txt"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSL-1.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "png",
+      "type": "library",
+      "name": "libpng",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Statically linked by the editor for wall generation; retained historical version-1 notices also appear in the upstream license file."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/docs/foss/EDITOR_NOTICES.md"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/libpng-1.6.37.LICENSE.txt"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/libpng-1.6.37.tar.gz"
+        }
+      ],
+      "version": "1.6.37",
+      "licenses": [
+        {
+          "expression": "libpng-2.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "zlib",
+      "type": "library",
+      "name": "zlib",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Selected routines linked by the editor."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/docs/foss/EDITOR_NOTICES.md"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/zlib-1.1.4-README.txt"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/zlib-1.1.4.tar.gz"
+        }
+      ],
+      "version": "1.1.4",
+      "licenses": [
+        {
+          "expression": "Zlib"
+        }
+      ]
+    },
+    {
+      "bom-ref": "llvm-cxx",
+      "type": "library",
+      "name": "libc++",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Application target runtime. Primary project license; retained upstream license file includes component-specific notices."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/BUILD-DEPENDENCIES.md"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/LLVM-libcxx-LICENSE.TXT"
+        }
+      ],
+      "version": "23.1.7",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 WITH LLVM-exception"
+        }
+      ]
+    },
+    {
+      "bom-ref": "llvm-abi",
+      "type": "library",
+      "name": "libc++abi",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Application target runtime. Primary project license; retained upstream license file includes component-specific notices."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/BUILD-DEPENDENCIES.md"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/LLVM-libcxxabi-LICENSE.TXT"
+        }
+      ],
+      "version": "23.1.7",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 WITH LLVM-exception"
+        }
+      ]
+    },
+    {
+      "bom-ref": "llvm-unwind",
+      "type": "library",
+      "name": "libunwind",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Application target runtime. Primary project license; retained upstream license file includes component-specific notices."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/BUILD-DEPENDENCIES.md"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/LLVM-libunwind-LICENSE.TXT"
+        }
+      ],
+      "version": "23.1.7",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 WITH LLVM-exception"
+        }
+      ]
+    },
+    {
+      "bom-ref": "llvm-builtins",
+      "type": "library",
+      "name": "compiler-rt builtins",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Static compiler-rt builtins for the two applications and the locally built SDL DLL. Upstream component-specific notices accompany the primary license."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/BUILD-DEPENDENCIES.md"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/LLVM-compiler-rt-LICENSE.TXT"
+        }
+      ],
+      "version": "23.1.7",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 WITH LLVM-exception"
+        }
+      ]
+    },
+    {
+      "bom-ref": "mingw",
+      "type": "library",
+      "name": "MinGW-w64 i686-w64-mingw32 target runtime and import definitions",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Selected startup, runtime, GUID and import definitions for the applications and the locally built SDL DLL. Per-file terms apply. The target inventory records linked members and selected source paths."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/mingw-i686-linked-source.tar.gz"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/target-runtime-closure.json"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/docs/foss/upstream-notices/COPYING.mingw-w64-runtime.txt"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/runtime-rebuild.json"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/import-definitions.json"
+        }
+      ],
+      "version": "44440eafbd82db5accf0d0adb7ae07caf405a816"
+    },
+    {
+      "bom-ref": "sdl",
+      "type": "library",
+      "name": "Simple DirectMedia Layer",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Locally compiled Windows x86 SDL DLL. Release hash, source and compiler-input checks, archive selections, PE imports, and preservation of the release API are recorded in the verification evidence. SDL project license with additional per-file notices."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/docs/license-audit/sdl-rc3.json"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/target-runtime-closure.json"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/SDL-LICENSE.txt"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/SDL3-3.4.22-Windows-source.tar.gz"
+        },
+        {
+          "name": "dungeoncraft:shippedPath",
+          "value": "Portable/Designs/The Hollow Crypt.dsn/SDL3.dll"
+        },
+        {
+          "name": "dungeoncraft:shippedPath",
+          "value": "Portable/Editor/SDL3.dll"
+        },
+        {
+          "name": "dungeoncraft:shippedPath",
+          "value": "Portable/Editor/TemplateDesign.dsn/SDL3.dll"
+        },
+        {
+          "name": "dungeoncraft:shippedPath",
+          "value": "Portable/Games/Classic/SDL3.dll"
+        },
+        {
+          "name": "dungeoncraft:shippedPath",
+          "value": "Portable/Games/Expanded/SDL3.dll"
+        }
+      ],
+      "version": "3.4.22",
+      "licenses": [
+        {
+          "expression": "Zlib"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "60ca56ab31709c5f764ca5fe722be09300f1c3f592679826566144b479e581de"
+        }
+      ]
+    },
+    {
+      "bom-ref": "sdl-source",
+      "type": "library",
+      "name": "SDL Windows source selection",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Vendor source and additional notice families. Inclusion in this source subset alone does not establish reachability inside the DLL."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/SDL3-3.4.22-Windows-source.tar.gz"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/SDL-bundled-source-notices.txt"
+        }
+      ],
+      "version": "3.4.22",
+      "licenses": [
+        {
+          "expression": "Zlib"
+        }
+      ]
+    },
+    {
+      "bom-ref": "stb",
+      "type": "library",
+      "name": "stb_image",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Decoder bundled with SDL"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/SDL-stb_image-LICENSE-excerpt.txt"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT OR Unlicense"
+        }
+      ]
+    },
+    {
+      "bom-ref": "yuv",
+      "type": "library",
+      "name": "yuv2rgb",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Source and notice carried by SDL"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/SDL-src-video-yuv2rgb-LICENSE.txt"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hid",
+      "type": "library",
+      "name": "HIDAPI",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "SDL source carries BSD, original HIDAPI and GPL alternatives. See selection and terms in the cited files."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/SDL-src-hidapi-LICENSE.txt.txt"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/SDL-src-hidapi-LICENSE-bsd.txt.txt"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/SDL-src-hidapi-LICENSE-orig.txt.txt"
+        }
+      ]
+    },
+    {
+      "bom-ref": "dxhdr",
+      "type": "library",
+      "name": "Microsoft DirectX headers in SDL",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Documented header material in vendor sources; separate from the historical application graphics code."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/SDL-DirectX-Headers-MIT.txt"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ]
+    },
+    {
+      "bom-ref": "othersdl",
+      "type": "library",
+      "name": "Other SDL constituent notices",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Khronos, Sun math and platform-specific source notices are indexed by path in the cited notice; mixed per-file terms."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/SDL-bundled-source-notices.txt"
+        }
+      ]
+    },
+    {
+      "bom-ref": "win",
+      "type": "operating-system",
+      "name": "Windows runtime and system services",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Windows operating-system runtime dependency, including UCRT supplied by Windows, graphics, audio, imaging, fonts, shell and DbgHelp."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/docs/foss/OPEN_PLAYER_NOTICES.md"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/docs/foss/EDITOR_NOTICES.md"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/src/Shared/CrashDiagnostics.cpp"
+        }
+      ]
+    },
+    {
+      "bom-ref": "build",
+      "type": "framework",
+      "name": "RC3 build environment",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Build-time inputs. Component version pins are in the build script. Target runtime objects appear elsewhere in the graph."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/scripts/build-foss.ps1"
+        }
+      ]
+    },
+    {
+      "bom-ref": "llvm-tools",
+      "type": "application",
+      "name": "LLVM-MinGW",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Build-time host toolchain (Clang 23.1.7). Mixed per-tool licenses."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/scripts/build-foss.ps1"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/BUILD-DEPENDENCIES.md"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/LLVM-MinGW-LICENSE.txt"
+        }
+      ],
+      "version": "20261202"
+    },
+    {
+      "bom-ref": "cmake",
+      "type": "application",
+      "name": "CMake",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Downloaded build tool. The host executable is outside both runnable kits."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/scripts/build-foss.ps1"
+        }
+      ],
+      "version": "3.31.8"
+    },
+    {
+      "bom-ref": "ninja",
+      "type": "application",
+      "name": "Ninja",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Downloaded build tool. The host executable is outside both runnable kits."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/scripts/build-foss.ps1"
+        }
+      ],
+      "version": "1.13.1"
+    },
+    {
+      "bom-ref": "media",
+      "type": "data",
+      "name": "Adventure, starter template and editor artwork",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Shipped game and editor content. Its license depends on the particular work."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/docs/foss/EDITOR_NOTICES.md"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Portable/Games/Classic/NOTICE-Art-Manifest.txt"
+        }
+      ]
+    },
+    {
+      "bom-ref": "hc",
+      "type": "data",
+      "name": "The Hollow Crypt original content",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Original maps, narrative, quests, score and synthesized sound effects; the grant is limited to original contributions."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Portable/Games/Classic/LICENSE-HollowCrypt.txt"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "CC0-1.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "starter",
+      "type": "data",
+      "name": "Original-game starter (Tideglass)",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Original game assets as identified by the asset notice."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Portable/Editor/TemplateDesign.dsn/LICENSE-Tideglass.txt"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Portable/Editor/TemplateDesign.dsn/NOTICE-Assets.txt"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "CC0-1.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "mapart",
+      "type": "data",
+      "name": "Editor map controls and help",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Authored editor map artwork and associated help."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Portable/Editor/EditorResources/NOTICE.txt"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "CC0-1.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "denzi-tiles",
+      "type": "data",
+      "name": "DENZI public domain tiles and creatures",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Selected tiles, creatures and application chest icon."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Portable/Games/Classic/NOTICE-DENZI.txt"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Portable/Games/Classic/NOTICE-Art-Manifest.txt"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/docs/foss/EDITOR_NOTICES.md"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "CC0-1.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "denzi-gui",
+      "type": "data",
+      "name": "DENZI GUI art and credited derivatives",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Portraits, interface images and GUI-based compositions. Preserve credit, changes and share-alike terms."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Portable/Games/Classic/NOTICE-DENZI.txt"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Portable/Games/Classic/NOTICE-Art-Manifest.txt"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Portable/Games/Classic/LICENSE-DENZI-GUI.txt"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "CC-BY-SA-3.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "sdl-sdk",
+      "type": "library",
+      "name": "SDL Windows x86 development headers and import library",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "SDK inputs used when compiling and linking the two application executables. Both runnable packages stage the separately source-built DLL."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/scripts/build-foss.ps1"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Source/CMakeLists.txt"
+        }
+      ],
+      "version": "3.4.22",
+      "licenses": [
+        {
+          "expression": "Zlib"
+        }
+      ]
+    },
+    {
+      "bom-ref": "zlib-wrapper",
+      "type": "library",
+      "name": "zlib contrib/iostream2 wrapper",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Source in upstream zlib archive. The editor uses the selected C compression library. See the wrapper notice for its distinct terms."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/zlib-1.1.4.tar.gz"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Notices/ZLIB-IOSTREAM2.txt"
+        }
+      ]
+    },
+    {
+      "bom-ref": "llvm-libc-headers",
+      "type": "library",
+      "name": "LLVM libc shared implementation headers",
+      "properties": [
+        {
+          "name": "dungeoncraft:role",
+          "value": "Header inputs needed for recompiling the C++ runtime. These are a component of the LLVM source closure; Windows provides the system UCRT."
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/llvm-23.1.7-libc-shared-headers.tar.gz"
+        },
+        {
+          "name": "dungeoncraft:evidence",
+          "value": "Corresponding-Source/Dependency-Source/BUILD-DEPENDENCIES.md"
+        }
+      ],
+      "version": "23.1.7",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 WITH LLVM-exception"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "rc3",
+      "dependsOn": [
+        "editor",
+        "player",
+        "build",
+        "media",
+        "vendor-source"
+      ]
+    },
+    {
+      "ref": "editor",
+      "dependsOn": [
+        "sdl",
+        "llvm-cxx",
+        "llvm-abi",
+        "llvm-unwind",
+        "llvm-builtins",
+        "mingw",
+        "win",
+        "regex",
+        "mt",
+        "json",
+        "denzi-tiles",
+        "png",
+        "zlib"
+      ]
+    },
+    {
+      "ref": "player",
+      "dependsOn": [
+        "sdl",
+        "llvm-cxx",
+        "llvm-abi",
+        "llvm-unwind",
+        "llvm-builtins",
+        "mingw",
+        "win",
+        "regex",
+        "mt",
+        "json",
+        "denzi-tiles"
+      ]
+    },
+    {
+      "ref": "regex",
+      "dependsOn": []
+    },
+    {
+      "ref": "mt",
+      "dependsOn": []
+    },
+    {
+      "ref": "json",
+      "dependsOn": []
+    },
+    {
+      "ref": "vendor-source",
+      "dependsOn": [
+        "sdl-source",
+        "json-source",
+        "llvm-builtins",
+        "llvm-cxx",
+        "llvm-abi",
+        "llvm-unwind",
+        "mingw",
+        "png",
+        "zlib",
+        "zlib-wrapper",
+        "llvm-libc-headers"
+      ]
+    },
+    {
+      "ref": "json-source",
+      "dependsOn": [
+        "grisu",
+        "utf8",
+        "hedley",
+        "range"
+      ]
+    },
+    {
+      "ref": "grisu",
+      "dependsOn": []
+    },
+    {
+      "ref": "utf8",
+      "dependsOn": []
+    },
+    {
+      "ref": "hedley",
+      "dependsOn": []
+    },
+    {
+      "ref": "range",
+      "dependsOn": []
+    },
+    {
+      "ref": "png",
+      "dependsOn": [
+        "zlib"
+      ]
+    },
+    {
+      "ref": "zlib",
+      "dependsOn": []
+    },
+    {
+      "ref": "llvm-cxx",
+      "dependsOn": [
+        "llvm-libc-headers"
+      ]
+    },
+    {
+      "ref": "llvm-abi",
+      "dependsOn": []
+    },
+    {
+      "ref": "llvm-unwind",
+      "dependsOn": []
+    },
+    {
+      "ref": "llvm-builtins",
+      "dependsOn": []
+    },
+    {
+      "ref": "mingw",
+      "dependsOn": []
+    },
+    {
+      "ref": "sdl",
+      "dependsOn": [
+        "win",
+        "mingw",
+        "llvm-builtins",
+        "yuv",
+        "hid"
+      ]
+    },
+    {
+      "ref": "sdl-source",
+      "dependsOn": [
+        "stb",
+        "yuv",
+        "hid",
+        "dxhdr",
+        "othersdl"
+      ]
+    },
+    {
+      "ref": "stb",
+      "dependsOn": []
+    },
+    {
+      "ref": "yuv",
+      "dependsOn": []
+    },
+    {
+      "ref": "hid",
+      "dependsOn": []
+    },
+    {
+      "ref": "dxhdr",
+      "dependsOn": []
+    },
+    {
+      "ref": "othersdl",
+      "dependsOn": []
+    },
+    {
+      "ref": "win",
+      "dependsOn": []
+    },
+    {
+      "ref": "build",
+      "dependsOn": [
+        "llvm-tools",
+        "cmake",
+        "ninja",
+        "sdl-sdk"
+      ]
+    },
+    {
+      "ref": "llvm-tools",
+      "dependsOn": []
+    },
+    {
+      "ref": "cmake",
+      "dependsOn": []
+    },
+    {
+      "ref": "ninja",
+      "dependsOn": []
+    },
+    {
+      "ref": "media",
+      "dependsOn": [
+        "hc",
+        "starter",
+        "mapart",
+        "denzi-tiles",
+        "denzi-gui"
+      ]
+    },
+    {
+      "ref": "hc",
+      "dependsOn": []
+    },
+    {
+      "ref": "starter",
+      "dependsOn": []
+    },
+    {
+      "ref": "mapart",
+      "dependsOn": []
+    },
+    {
+      "ref": "denzi-tiles",
+      "dependsOn": []
+    },
+    {
+      "ref": "denzi-gui",
+      "dependsOn": []
+    },
+    {
+      "ref": "sdl-sdk",
+      "dependsOn": []
+    },
+    {
+      "ref": "zlib-wrapper",
+      "dependsOn": []
+    },
+    {
+      "ref": "llvm-libc-headers",
+      "dependsOn": []
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "incomplete",
+      "assemblies": [
+        "rc3"
+      ]
+    }
+  ]
+}

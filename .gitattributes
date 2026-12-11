@@ -1,0 +1,2 @@
+# Preserve all exact release input bytes, including resource notice line endings.
+* -text

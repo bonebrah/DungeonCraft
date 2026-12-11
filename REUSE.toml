@@ -1,0 +1,611 @@
+version = 1
+
+# Preserve the grants in the original files. Annotations supplement their notices.
+
+[[annotations]]
+path = [
+  "src/Shared/ASL.cpp",
+  "src/Shared/ASL.h",
+  "src/Shared/Char.cpp",
+  "src/Shared/Char.h",
+  "src/Shared/ConfigFile.cpp",
+  "src/Shared/ConfigFile.h",
+  "src/Shared/Externs.h",
+  "src/Shared/FileParse.cpp",
+  "src/Shared/FileParse.h",
+  "src/Shared/GPDLexec.cpp",
+  "src/Shared/GPDLexec.h",
+  "src/Shared/GameEvent.cpp",
+  "src/Shared/GameEvent.h",
+  "src/Shared/GameRules.cpp",
+  "src/Shared/GameRules.h",
+  "src/Shared/GlobalData.cpp",
+  "src/Shared/GlobalData.h",
+  "src/Shared/Graphics.cpp",
+  "src/Shared/Graphics.h",
+  "src/Shared/Items.cpp",
+  "src/Shared/Items.h",
+  "src/Shared/Level.cpp",
+  "src/Shared/Level.h",
+  "src/Shared/MessageMap.cpp",
+  "src/Shared/MessageMap.h",
+  "src/Shared/Money.cpp",
+  "src/Shared/Money.h",
+  "src/Shared/Monster.cpp",
+  "src/Shared/Monster.h",
+  "src/Shared/Party.cpp",
+  "src/Shared/Party.h",
+  "src/Shared/PicData.cpp",
+  "src/Shared/PicData.h",
+  "src/Shared/PicSlot.cpp",
+  "src/Shared/PicSlot.h",
+  "src/Shared/RunTimeIF.cpp",
+  "src/Shared/RunTimeIF.h",
+  "src/Shared/SharedQueue.h",
+  "src/Shared/SoundMgr.cpp",
+  "src/Shared/SoundMgr.h",
+  "src/Shared/Specab.cpp",
+  "src/Shared/Specab.h",
+  "src/Shared/Spell.cpp",
+  "src/Shared/Spell.h",
+  "src/Shared/SurfaceMgr.h",
+  "src/Shared/Timer.cpp",
+  "src/Shared/Timer.h",
+  "src/Shared/Viewport.cpp",
+  "src/Shared/Viewport.h",
+  "src/Shared/class.cpp",
+  "src/Shared/class.h",
+  "src/Shared/stdafx.h",
+  "src/Shared/traits.cpp",
+  "src/Shared/traits.h",
+  "src/UAFWin/CProcinp.cpp",
+  "src/UAFWin/CProcinp.h",
+  "src/UAFWin/CharStatsForm.cpp",
+  "src/UAFWin/CharStatsForm.h",
+  "src/UAFWin/Combatant.cpp",
+  "src/UAFWin/Combatant.h",
+  "src/UAFWin/Combatants.cpp",
+  "src/UAFWin/Combatants.h",
+  "src/UAFWin/Dgngame.cpp",
+  "src/UAFWin/Dgngame.h",
+  "src/UAFWin/Disptext.cpp",
+  "src/UAFWin/Disptext.h",
+  "src/UAFWin/Drawtile.cpp",
+  "src/UAFWin/Drawtile.h",
+  "src/UAFWin/Dungeon.cpp",
+  "src/UAFWin/Dungeon.h",
+  "src/UAFWin/FormattedText.cpp",
+  "src/UAFWin/FormattedText.h",
+  "src/UAFWin/GameMenu.cpp",
+  "src/UAFWin/GameMenu.h",
+  "src/UAFWin/Getinput.cpp",
+  "src/UAFWin/Getinput.h",
+  "src/UAFWin/ItemsForm.cpp",
+  "src/UAFWin/ItemsForm.h",
+  "src/UAFWin/Mainfrm.cpp",
+  "src/UAFWin/Mainfrm.h",
+  "src/UAFWin/MouseThread.cpp",
+  "src/UAFWin/MouseThread.h",
+  "src/UAFWin/RestTimeForm.cpp",
+  "src/UAFWin/RestTimeForm.h",
+  "src/UAFWin/RunEvent.cpp",
+  "src/UAFWin/Screen.cpp",
+  "src/UAFWin/Screen.h",
+  "src/UAFWin/SpellForm.cpp",
+  "src/UAFWin/SpellForm.h",
+  "src/UAFWin/TextForm.cpp",
+  "src/UAFWin/TextForm.h",
+  "src/UAFWin/Treas.cpp",
+  "src/UAFWin/Treas.h",
+  "src/UAFWin/path.cpp",
+  "src/UAFWin/path.h",
+  "src/UAFWinEd/AccessDlg.cpp",
+  "src/UAFWinEd/AddSpecialObject.cpp",
+  "src/UAFWinEd/AddSpecialObject.h",
+  "src/UAFWinEd/Addnpc.cpp",
+  "src/UAFWinEd/Addnpc.h",
+  "src/UAFWinEd/AnimationStyle.cpp",
+  "src/UAFWinEd/AnimationStyle.h",
+  "src/UAFWinEd/AskSureDlg.cpp",
+  "src/UAFWinEd/AttibuteDataEdit.cpp",
+  "src/UAFWinEd/AttibuteDataEdit.h",
+  "src/UAFWinEd/AttributeSelect.cpp",
+  "src/UAFWinEd/AttributeSelect.h",
+  "src/UAFWinEd/BkGndPicDlg.cpp",
+  "src/UAFWinEd/BkGndPicDlg.h",
+  "src/UAFWinEd/Buttons.cpp",
+  "src/UAFWinEd/Buttons.h",
+  "src/UAFWinEd/Campevnt.cpp",
+  "src/UAFWinEd/Campevnt.h",
+  "src/UAFWinEd/Cbattres.cpp",
+  "src/UAFWinEd/Cbattres.h",
+  "src/UAFWinEd/CharacterEditor.cpp",
+  "src/UAFWinEd/CharacterEditor.h",
+  "src/UAFWinEd/Chardlg.cpp",
+  "src/UAFWinEd/Chardlg.h",
+  "src/UAFWinEd/ChooseCombatMonsters.cpp",
+  "src/UAFWinEd/ChooseMonster.cpp",
+  "src/UAFWinEd/ChooseMonster.h",
+  "src/UAFWinEd/ChooseNPC.cpp",
+  "src/UAFWinEd/ChooseNPC.h",
+  "src/UAFWinEd/ChooseOptions.cpp",
+  "src/UAFWinEd/ChooseSpeclAbDlg.cpp",
+  "src/UAFWinEd/ChooseSpeclAbDlg.h",
+  "src/UAFWinEd/ChurchDlg.cpp",
+  "src/UAFWinEd/ChurchDlg.h",
+  "src/UAFWinEd/ClassDlg.cpp",
+  "src/UAFWinEd/ClassDlg.h",
+  "src/UAFWinEd/Colorbox.cpp",
+  "src/UAFWinEd/Colorbox.h",
+  "src/UAFWinEd/CombatEvent.cpp",
+  "src/UAFWinEd/CombatEvent.h",
+  "src/UAFWinEd/CombatMonsterDetails.cpp",
+  "src/UAFWinEd/CombatTreasureDlg.cpp",
+  "src/UAFWinEd/CombatTreasureDlg.h",
+  "src/UAFWinEd/CrossReference.h",
+  "src/UAFWinEd/CrossReferenceDlg.cpp",
+  "src/UAFWinEd/Dbutils.cpp",
+  "src/UAFWinEd/Dbutils.h",
+  "src/UAFWinEd/DesignList.cpp",
+  "src/UAFWinEd/DesignList.h",
+  "src/UAFWinEd/DesignStatsDlg.cpp",
+  "src/UAFWinEd/DesignStatsDlg.h",
+  "src/UAFWinEd/DiffLvlData.cpp",
+  "src/UAFWinEd/DiffLvlData.h",
+  "src/UAFWinEd/DiffLvlSettings.cpp",
+  "src/UAFWinEd/DiffLvlSettings.h",
+  "src/UAFWinEd/DlgPicture.cpp",
+  "src/UAFWinEd/DlgPicture.h",
+  "src/UAFWinEd/EditAttributes.cpp",
+  "src/UAFWinEd/EditAttributes.h",
+  "src/UAFWinEd/EditBGSlots.cpp",
+  "src/UAFWinEd/EditBGSlots.h",
+  "src/UAFWinEd/EditText.cpp",
+  "src/UAFWinEd/EditText.h",
+  "src/UAFWinEd/EditWallSlots.cpp",
+  "src/UAFWinEd/EditWallSlots.h",
+  "src/UAFWinEd/EditorOptions.cpp",
+  "src/UAFWinEd/EditorOptions.h",
+  "src/UAFWinEd/Encnter.cpp",
+  "src/UAFWinEd/Encnter.h",
+  "src/UAFWinEd/EntryPointDlg.cpp",
+  "src/UAFWinEd/EntryPointDlg.h",
+  "src/UAFWinEd/EventViewer.cpp",
+  "src/UAFWinEd/EventViewer.h",
+  "src/UAFWinEd/GetMoney.cpp",
+  "src/UAFWinEd/GetMoney.h",
+  "src/UAFWinEd/GetMoneySackData.cpp",
+  "src/UAFWinEd/GetMoneySackData.h",
+  "src/UAFWinEd/Givedmg.cpp",
+  "src/UAFWinEd/Givedmg.h",
+  "src/UAFWinEd/Giveexp.cpp",
+  "src/UAFWinEd/Giveexp.h",
+  "src/UAFWinEd/GlobalDataDlg.cpp",
+  "src/UAFWinEd/GlobalDataDlg.h",
+  "src/UAFWinEd/GlobalSndChooser.cpp",
+  "src/UAFWinEd/GlobalSndChooser.h",
+  "src/UAFWinEd/Globtext.cpp",
+  "src/UAFWinEd/Globtext.h",
+  "src/UAFWinEd/HealParty.cpp",
+  "src/UAFWinEd/HealParty.h",
+  "src/UAFWinEd/Help.cpp",
+  "src/UAFWinEd/Help.h",
+  "src/UAFWinEd/IconPicDlg.cpp",
+  "src/UAFWinEd/IconPicDlg.h",
+  "src/UAFWinEd/IconPicPoolDlg.cpp",
+  "src/UAFWinEd/IconPicPoolDlg.h",
+  "src/UAFWinEd/ImportFRUAData.cpp",
+  "src/UAFWinEd/ImportWarning.cpp",
+  "src/UAFWinEd/ImportWarning.h",
+  "src/UAFWinEd/ItemDB.cpp",
+  "src/UAFWinEd/ItemDB.h",
+  "src/UAFWinEd/ItemDBDlg.cpp",
+  "src/UAFWinEd/ItemDBDlg.h",
+  "src/UAFWinEd/ItemEditor.cpp",
+  "src/UAFWinEd/ItemEditor.h",
+  "src/UAFWinEd/ItemKeyQuestDlg.cpp",
+  "src/UAFWinEd/ItemKeyQuestDlg.h",
+  "src/UAFWinEd/Itemdlg.cpp",
+  "src/UAFWinEd/Itemdlg.h",
+  "src/UAFWinEd/JournalAddEventDlg.cpp",
+  "src/UAFWinEd/JournalAddEventDlg.h",
+  "src/UAFWinEd/JournalDataDlg.cpp",
+  "src/UAFWinEd/JournalDataDlg.h",
+  "src/UAFWinEd/JournalEntryDlg.cpp",
+  "src/UAFWinEd/JournalEntryDlg.h",
+  "src/UAFWinEd/LogicBlock.cpp",
+  "src/UAFWinEd/LogicBlock.h",
+  "src/UAFWinEd/MagicalItemProp.cpp",
+  "src/UAFWinEd/MainFrm.cpp",
+  "src/UAFWinEd/MainFrm.h",
+  "src/UAFWinEd/Mapstyle.cpp",
+  "src/UAFWinEd/Mapstyle.h",
+  "src/UAFWinEd/MoneyConfigDlg.cpp",
+  "src/UAFWinEd/MoneyConfigDlg.h",
+  "src/UAFWinEd/MonsterAttackDetails.cpp",
+  "src/UAFWinEd/MonsterAttackDetails.h",
+  "src/UAFWinEd/MonsterAttacksDlg.cpp",
+  "src/UAFWinEd/MonsterAttacksDlg.h",
+  "src/UAFWinEd/MonsterDBDlg.cpp",
+  "src/UAFWinEd/MonsterDBDlg.h",
+  "src/UAFWinEd/MonsterEditor.cpp",
+  "src/UAFWinEd/MonsterEditor.h",
+  "src/UAFWinEd/Npcsays.cpp",
+  "src/UAFWinEd/Npcsays.h",
+  "src/UAFWinEd/PassTimeDlg.cpp",
+  "src/UAFWinEd/PassTimeDlg.h",
+  "src/UAFWinEd/Password.cpp",
+  "src/UAFWinEd/Password.h",
+  "src/UAFWinEd/PlayMovieDlg.cpp",
+  "src/UAFWinEd/PlayMovieDlg.h",
+  "src/UAFWinEd/PreviewFileDlg.cpp",
+  "src/UAFWinEd/PreviewFileDlg.h",
+  "src/UAFWinEd/QButtonOptions.cpp",
+  "src/UAFWinEd/QButtonOptions.h",
+  "src/UAFWinEd/QListOptions.cpp",
+  "src/UAFWinEd/QListOptions.h",
+  "src/UAFWinEd/QuestEventData.cpp",
+  "src/UAFWinEd/QuestEventData.h",
+  "src/UAFWinEd/QuestionYesNoData.cpp",
+  "src/UAFWinEd/QuestionYesNoData.h",
+  "src/UAFWinEd/RandomEvent.cpp",
+  "src/UAFWinEd/Removnpc.cpp",
+  "src/UAFWinEd/Removnpc.h",
+  "src/UAFWinEd/RequestFilename.cpp",
+  "src/UAFWinEd/RequestFilename.h",
+  "src/UAFWinEd/ScrollPicDlg.cpp",
+  "src/UAFWinEd/ScrollPicDlg.h",
+  "src/UAFWinEd/SelectLevel.cpp",
+  "src/UAFWinEd/SelectLevel.h",
+  "src/UAFWinEd/SelectPicDlg.cpp",
+  "src/UAFWinEd/SelectPicDlg.h",
+  "src/UAFWinEd/Shopdlg.cpp",
+  "src/UAFWinEd/Shopdlg.h",
+  "src/UAFWinEd/SmallPicDlg.cpp",
+  "src/UAFWinEd/SmallPicDlg.h",
+  "src/UAFWinEd/SmallPicPoolDlg.cpp",
+  "src/UAFWinEd/SmallPicPoolDlg.h",
+  "src/UAFWinEd/SmallTownEvent.cpp",
+  "src/UAFWinEd/SmallTownEvent.h",
+  "src/UAFWinEd/SoundChooser.cpp",
+  "src/UAFWinEd/SoundChooser.h",
+  "src/UAFWinEd/SoundEventDlg.cpp",
+  "src/UAFWinEd/SoundEventDlg.h",
+  "src/UAFWinEd/SpecialItemDlg1.cpp",
+  "src/UAFWinEd/SpecialItemDlg1.h",
+  "src/UAFWinEd/SpellAttribute.cpp",
+  "src/UAFWinEd/SpellAttribute.h",
+  "src/UAFWinEd/SpellDBDlgEx.cpp",
+  "src/UAFWinEd/SpellDBDlgEx.h",
+  "src/UAFWinEd/SpellEditor.cpp",
+  "src/UAFWinEd/SpellEditor.h",
+  "src/UAFWinEd/Spelldlg.cpp",
+  "src/UAFWinEd/Spelldlg.h",
+  "src/UAFWinEd/StepEventDlg.cpp",
+  "src/UAFWinEd/StepEventDlg.h",
+  "src/UAFWinEd/TakePartyItems.cpp",
+  "src/UAFWinEd/TakePartyItems.h",
+  "src/UAFWinEd/Tavdlg.cpp",
+  "src/UAFWinEd/Tavdlg.h",
+  "src/UAFWinEd/TavernTalesDlg.cpp",
+  "src/UAFWinEd/TavernTalesDlg.h",
+  "src/UAFWinEd/TeleportDlg.cpp",
+  "src/UAFWinEd/TeleportDlg.h",
+  "src/UAFWinEd/TestPartySelectDlg.cpp",
+  "src/UAFWinEd/TestPartySelectDlg.h",
+  "src/UAFWinEd/TextEvent.cpp",
+  "src/UAFWinEd/TextEvent.h",
+  "src/UAFWinEd/TitleScreenConfig.cpp",
+  "src/UAFWinEd/TitleScreenConfig.h",
+  "src/UAFWinEd/TitleScreenData.cpp",
+  "src/UAFWinEd/TitleScreenData.h",
+  "src/UAFWinEd/Tour.cpp",
+  "src/UAFWinEd/Tour.h",
+  "src/UAFWinEd/Traindlg.cpp",
+  "src/UAFWinEd/Traindlg.h",
+  "src/UAFWinEd/TransferEvent.cpp",
+  "src/UAFWinEd/TransferEvent.h",
+  "src/UAFWinEd/UAFWinEd.cpp",
+  "src/UAFWinEd/UAFWinEd.h",
+  "src/UAFWinEd/UAFWinEdDoc.cpp",
+  "src/UAFWinEd/UAFWinEdDoc.h",
+  "src/UAFWinEd/UAFWinEdView.cpp",
+  "src/UAFWinEd/UAFWinEdView.h",
+  "src/UAFWinEd/UAImport.h",
+  "src/UAFWinEd/UtilitiesEventData.cpp",
+  "src/UAFWinEd/UtilitiesEventData.h",
+  "src/UAFWinEd/VaultEvent.cpp",
+  "src/UAFWinEd/VaultEvent.h",
+  "src/UAFWinEd/VersionDlg.cpp",
+  "src/UAFWinEd/VersionDlg.h",
+  "src/UAFWinEd/WallPicDlg.cpp",
+  "src/UAFWinEd/WallPicDlg.h",
+  "src/UAFWinEd/WhoPaysDlg.cpp",
+  "src/UAFWinEd/WhoPaysDlg.h",
+  "src/UAFWinEd/WhoTriesDlg.cpp",
+  "src/UAFWinEd/WhoTriesDlg.h",
+  "src/UAFWinEd/Zonedlg.cpp",
+  "src/UAFWinEd/Zonedlg.h",
+  "src/UAFWinEd/magicalitemprop.h"
+]
+precedence = "aggregate"
+SPDX-License-Identifier = "GPL-2.0-or-later"
+
+[[annotations]]
+path = [
+  "src/Shared/GPDLOpCodes.h",
+  "src/Shared/GPDLcomp.cpp",
+  "src/Shared/GPDLcomp.h",
+  "src/Shared/ProjectVersion.h",
+  "src/Shared/Property.cpp",
+  "src/Shared/Property.h",
+  "src/Shared/ramfile.cpp",
+  "src/Shared/ramfile.h",
+  "src/UAFWin/CombatSummary.h",
+  "src/UAFWin/Forth.cpp",
+  "src/UAFWin/ObjectScripts.cpp",
+  "src/UAFWin/ObjectScripts.h",
+  "src/UAFWin/resource.h",
+  "src/UAFWinEd/AccessDlg.h",
+  "src/UAFWinEd/AskSureDlg.h",
+  "src/UAFWinEd/ChooseCombatMonsters.h",
+  "src/UAFWinEd/ChooseOptions.h",
+  "src/UAFWinEd/CombatMonsterDetails.h",
+  "src/UAFWinEd/FlowControl.cpp",
+  "src/UAFWinEd/FlowControl.h",
+  "src/UAFWinEd/GameResChange.cpp",
+  "src/UAFWinEd/GameResChange.h",
+  "src/UAFWinEd/ImportFRUAData.h",
+  "src/UAFWinEd/RandomEvent.h",
+  "src/UAFWinEd/Script.cpp",
+  "src/UAFWinEd/SearchParamDlg.cpp",
+  "src/UAFWinEd/SearchParamDlg.h",
+  "src/UAFWinEd/SpecAbMsgEnter.cpp",
+  "src/UAFWinEd/SpecAbMsgEnter.h",
+  "src/UAFWinEd/SpecAbMsgs.cpp",
+  "src/UAFWinEd/SpecAbMsgs.h",
+  "src/UAFWinEd/SpecialKeyBlockage.cpp",
+  "src/UAFWinEd/SpecialKeyBlockage.h",
+  "src/UAFWinEd/StartingEquipDlg.cpp",
+  "src/UAFWinEd/StartingEquipDlg.h",
+  "src/UAFWinEd/resource.h"
+]
+precedence = "aggregate"
+SPDX-License-Identifier = "GPL-2.0-or-later"
+SPDX-FileCopyrightText = "UAF Development Team and contributors"
+
+[[annotations]]
+path = [
+  "src/UAFWin/Dungeon.rc",
+  "src/UAFWinEd/UAFWinEd.rc"
+]
+precedence = "aggregate"
+SPDX-License-Identifier = "GPL-2.0-or-later"
+
+[[annotations]]
+path = [
+  "src/UAFWin/PlayerDisplay.cpp",
+  "src/UAFWin/PlayerDisplay.h",
+  "src/UAFWin/PlayerDpi.manifest",
+  "src/UAFWin/SaveSlot.cpp",
+  "src/UAFWin/SaveSlot.h",
+  "src/UAFWinEd/BaseDialog.h",
+  "src/UAFWinEd/EditorDialogLayout.h",
+  "src/UAFWinEd/EditorDialogViewport.cpp",
+  "src/UAFWinEd/EditorDialogViewport.h",
+  "src/UAFWinEd/EditorFolderPicker.cpp",
+  "src/UAFWinEd/EditorFolderPicker.h",
+  "src/UAFWinEd/GameValidation.cpp",
+  "src/UAFWinEd/GameValidation.h",
+  "src/UAFWinEd/GeneratedWallArt.cpp",
+  "src/UAFWinEd/GeneratedWallArt.h",
+  "src/UAFWinEd/SortableListCtrl.h",
+  "src/UAFWinEd/WallTexture.cpp",
+  "src/UAFWinEd/WallTexture.h",
+  "src/UAFWinEd/WallTextureDlg.cpp",
+  "src/UAFWinEd/WallTextureDlg.h",
+  "src/UAFWinEd/res/EditorWorkspace.rc2",
+  "src/foss/archive/design_identity.cpp",
+  "src/foss/archive/design_identity.h",
+  "src/foss/editor/EditorDpi.manifest",
+  "src/foss/editor/EditorNotices.rc2",
+  "src/foss/editor/EditorResourceIds.h",
+  "src/foss/editor/EditorStamp.rc"
+]
+precedence = "aggregate"
+SPDX-License-Identifier = "GPL-2.0-or-later"
+SPDX-FileCopyrightText = "2026 Dungeon Craft continuation contributors"
+
+[[annotations]]
+path = [
+  "src/Shared/regexp.cpp",
+  "src/Shared/regexp.h"
+]
+precedence = "aggregate"
+SPDX-License-Identifier = "LGPL-2.0-or-later"
+
+[[annotations]]
+path = "src/Shared/Globals.cpp"
+precedence = "override"
+SPDX-License-Identifier = "GPL-2.0-or-later AND LGPL-2.0-or-later"
+SPDX-FileCopyrightText = [
+  "2000 UAF Development Team",
+  "1997 Makoto Matsumoto and Takuji Nishimura",
+  "Shawn Cokus"
+]
+
+[[annotations]]
+path = "src/UAFWinEd/UAImport.cpp"
+precedence = "override"
+SPDX-License-Identifier = "GPL-2.0-or-later"
+SPDX-FileCopyrightText = [
+  "2000 UAF Development Team",
+  "1999 Bil Simser"
+]
+
+[[annotations]]
+path = "src/Shared/json.hpp"
+precedence = "override"
+SPDX-License-Identifier = "MIT AND CC0-1.0 AND BSL-1.0"
+SPDX-FileCopyrightText = [
+  "2013-2019 Niels Lohmann",
+  "2009 Florian Loitsch",
+  "2008-2009 Bjoern Hoehrmann",
+  "Evan Nemerson",
+  "2013-2014 Eric Niebler"
+]
+
+[[annotations]]
+path = "src/UAFWin/UAFWin.ico"
+precedence = "aggregate"
+SPDX-License-Identifier = "CC0-1.0"
+SPDX-FileCopyrightText = [
+  "DENZI",
+  "2026 Dungeon Craft continuation contributors"
+]
+
+[[annotations]]
+path = [
+  ".gitattributes",
+  ".gitignore",
+  "CMakeLists.txt",
+  "README.md",
+  "cmake/*.cmake",
+  "demos/HollowCrypt/Notices/NOTICE-DENZI.txt",
+  "docs/foss/EDITOR_NOTICES.md",
+  "scripts/build-foss.ps1",
+  "tests/foss/crash_probe.cmake",
+  "tests/foss/crash_probe.cpp"
+]
+precedence = "aggregate"
+SPDX-License-Identifier = "GPL-2.0-or-later"
+SPDX-FileCopyrightText = "2026 Dungeon Craft continuation contributors"
+
+[[annotations]]
+path = "docs/foss/OPEN_PLAYER_NOTICES.md"
+precedence = "override"
+SPDX-License-Identifier = "GPL-2.0-or-later AND MIT AND CC0-1.0 AND LGPL-2.0-or-later"
+SPDX-FileCopyrightText = [
+  "2026 Dungeon Craft continuation contributors",
+  "2013-2019 Niels Lohmann",
+  "2009 Florian Loitsch",
+  "Evan Nemerson",
+  "1993-1998 Free Software Foundation, Inc.",
+  "1997 Makoto Matsumoto and Takuji Nishimura",
+  "Shawn Cokus"
+]
+
+[[annotations]]
+path = "docs/audit/libpng-1.6.37.LICENSE.txt"
+precedence = "aggregate"
+SPDX-License-Identifier = "libpng-2.0 AND Libpng"
+
+[[annotations]]
+path = "docs/foss/upstream-notices/SDL-LICENSE.txt"
+precedence = "aggregate"
+SPDX-License-Identifier = "Zlib"
+
+[[annotations]]
+path = "docs/foss/upstream-notices/LLVM-MinGW-target-COPYING.txt"
+precedence = "aggregate"
+SPDX-License-Identifier = "ZPL-2.1"
+
+[[annotations]]
+path = "docs/foss/upstream-notices/SDL-stb_image-LICENSE-excerpt.txt"
+precedence = "aggregate"
+SPDX-License-Identifier = "MIT OR Unlicense"
+
+[[annotations]]
+path = "docs/foss/upstream-notices/zlib-1.1.4-README.txt"
+precedence = "override"
+SPDX-License-Identifier = "Zlib"
+SPDX-FileCopyrightText = "1995-2002 Jean-loup Gailly and Mark Adler"
+
+[[annotations]]
+path = "docs/foss/upstream-notices/LLVM-compiler-rt-LICENSE.TXT"
+precedence = "override"
+SPDX-License-Identifier = "(Apache-2.0 WITH LLVM-exception) AND (NCSA OR MIT)"
+SPDX-FileCopyrightText = [
+  "2009-2015 by the contributors listed in CREDITS.TXT",
+  "2009-2019 by the contributors listed in CREDITS.TXT"
+]
+
+[[annotations]]
+path = [
+  "docs/foss/upstream-notices/LLVM-libcxx-LICENSE.TXT",
+  "docs/foss/upstream-notices/LLVM-libcxxabi-LICENSE.TXT",
+  "docs/foss/upstream-notices/LLVM-libunwind-LICENSE.TXT"
+]
+precedence = "override"
+SPDX-License-Identifier = "(Apache-2.0 WITH LLVM-exception) AND (NCSA OR MIT)"
+SPDX-FileCopyrightText = [
+  "2009-2014 by the contributors listed in CREDITS.TXT",
+  "2009-2019 by the contributors listed in CREDITS.TXT"
+]
+
+[[annotations]]
+path = "docs/license-audit/notices/RANGE-V3.txt"
+precedence = "override"
+SPDX-License-Identifier = "BSL-1.0"
+SPDX-FileCopyrightText = "2013-2014 Eric Niebler"
+
+[[annotations]]
+path = "docs/license-audit/notices/JSON-UTF8.txt"
+precedence = "override"
+SPDX-License-Identifier = "MIT"
+SPDX-FileCopyrightText = "2008-2009 Bjoern Hoehrmann"
+
+[[annotations]]
+path = "docs/license-audit/notices/ZLIB-IOSTREAM2.txt"
+precedence = "override"
+SPDX-License-Identifier = "HPND-sell-variant"
+SPDX-FileCopyrightText = "1997 Christian Michelsen Research AS"
+
+[[annotations]]
+path = "docs/license-audit/notices/GCC-PBDS.txt"
+precedence = "override"
+SPDX-License-Identifier = "LicenseRef-IBM-HRL-PBDS"
+SPDX-FileCopyrightText = "2004 Ami Tavory and Vladimir Dreizin, IBM-HRL"
+
+[[annotations]]
+path = [
+  "docs/license-audit/sdl-rc3.json",
+  "scripts/release/components.json"
+]
+precedence = "override"
+SPDX-License-Identifier = "GPL-2.0-or-later"
+SPDX-FileCopyrightText = "2026 Dungeon Craft continuation contributors"
+
+[[annotations]]
+path = [
+  "docs/*.md",
+  "docs/sbom/*.json",
+  "ARCHIVE-SHA256SUMS.txt"
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Dungeon Craft continuation contributors"
+SPDX-License-Identifier = "GPL-2.0-or-later"
+
+[[annotations]]
+path = ["scripts/release/excluded-inputs.json", "scripts/release/verify_public_packages.py"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Dungeon Craft continuation contributors"
+SPDX-License-Identifier = "GPL-2.0-or-later"
+
+[[annotations]]
+path = "CONTRIBUTING.md"
+precedence = "aggregate"
+SPDX-License-Identifier = "GPL-2.0-or-later"
+SPDX-FileCopyrightText = "2026 Dungeon Craft continuation contributors"
+
+[[annotations]]
+path = "docs/screenshots/*.png"
+precedence = "override"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+SPDX-FileCopyrightText = ["DENZI", "2026 Dungeon Craft continuation contributors"]
+
+[[annotations]]
+path = "demos/HollowCrypt/expanded/config.txt"
+precedence = "aggregate"
+SPDX-License-Identifier = "CC0-1.0"
+SPDX-FileCopyrightText = "2026 Dungeon Craft continuation contributors"

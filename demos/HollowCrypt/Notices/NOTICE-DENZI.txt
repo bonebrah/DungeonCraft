@@ -1,0 +1,23 @@
+THE HOLLOW CRYPT | ART CREDITS
+
+Original pixel artwork by DENZI. The Dungeon Craft continuation contributors
+selected, cropped, scaled, arranged and adapted the images for this adventure.
+
+DENZI's public domain art (32x32 tiles and 32x48 creatures)
+https://opengameart.org/content/denzis-public-domain-art
+CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+DENZI's GUI artwork (portraits, interface graphics and GUI-based compositions)
+https://opengameart.org/content/denzis-gui-artwork
+Original artist site: http://www3.wind.ne.jp/DENZI/diary/
+Creative Commons Attribution-ShareAlike 3.0 Unported
+https://creativecommons.org/licenses/by-sa/3.0/
+
+The GUI-derived artwork in this adventure, including compositions that mix
+GUI elements with other art, is licensed under CC BY-SA 3.0. Preserve the
+credit, license link, indication of changes and the same license on adaptations.
+The included NOTICE-DENZI-original.txt and LICENSE-DENZI-GUI.txt reproduce
+the notices supplied in the artist's GUI archive. See NOTICE-Art-Manifest.txt
+for the individual conversions. The source kit also preserves the three
+original files and conversion tools.

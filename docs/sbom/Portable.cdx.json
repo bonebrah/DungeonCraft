@@ -1,0 +1,426 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "author": "anchore",
+          "name": "syft",
+          "version": "1.57.2"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "1f0eaae46eaa6ae0",
+      "type": "file",
+      "name": "DungeonCraft-RC3-Portable",
+      "version": "RC3"
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "80363156e6a9991e",
+      "type": "application",
+      "name": "Dungeon Craft Editor",
+      "version": "5.2.4.0",
+      "cpe": "cpe:2.3:a:Dungeon_Craft_Editor:Dungeon_Craft_Editor:5.2.4.0:*:*:*:*:*:*:*",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "pe-binary-package-cataloger"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "binary"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "pe-binary"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/Editor/DungeonCraftEditor.exe"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ff079024b1118c13",
+      "type": "application",
+      "name": "Dungeon Craft Engine",
+      "version": "5.2.1.0",
+      "cpe": "cpe:2.3:a:Dungeon_Craft_Engine:Dungeon_Craft_Engine:5.2.1.0:*:*:*:*:*:*:*",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "pe-binary-package-cataloger"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "binary"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "pe-binary"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/Designs/The Hollow Crypt.dsn/DungeonCraft.exe"
+        }
+      ]
+    },
+    {
+      "bom-ref": "0e57557ee2848747",
+      "type": "application",
+      "name": "Dungeon Craft Engine",
+      "version": "5.2.1.0",
+      "cpe": "cpe:2.3:a:Dungeon_Craft_Engine:Dungeon_Craft_Engine:5.2.1.0:*:*:*:*:*:*:*",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "pe-binary-package-cataloger"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "binary"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "pe-binary"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/Editor/TemplateDesign.dsn/DungeonCraft.exe"
+        }
+      ]
+    },
+    {
+      "bom-ref": "6f327c10f6204b71",
+      "type": "application",
+      "name": "Dungeon Craft Engine",
+      "version": "5.2.1.0",
+      "cpe": "cpe:2.3:a:Dungeon_Craft_Engine:Dungeon_Craft_Engine:5.2.1.0:*:*:*:*:*:*:*",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "pe-binary-package-cataloger"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "binary"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "pe-binary"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/Games/Classic/HollowCrypt.exe"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ce02117e084bfc7c",
+      "type": "application",
+      "name": "Dungeon Craft Engine",
+      "version": "5.2.1.0",
+      "cpe": "cpe:2.3:a:Dungeon_Craft_Engine:Dungeon_Craft_Engine:5.2.1.0:*:*:*:*:*:*:*",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "pe-binary-package-cataloger"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "binary"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "pe-binary"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/Games/Expanded/HollowCrypt.exe"
+        }
+      ]
+    },
+    {
+      "bom-ref": "8b65700a344d8de9",
+      "type": "application",
+      "name": "Simple DirectMedia Layer",
+      "version": "3, 4, 22, 0",
+      "cpe": "cpe:2.3:a:Simple_DirectMedia_Layer:Simple_DirectMedia_Layer:3\\,_4\\,_22\\,_0:*:*:*:*:*:*:*",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "pe-binary-package-cataloger"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "binary"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "pe-binary"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/Designs/The Hollow Crypt.dsn/SDL3.dll"
+        }
+      ]
+    },
+    {
+      "bom-ref": "760675729f6090f6",
+      "type": "application",
+      "name": "Simple DirectMedia Layer",
+      "version": "3, 4, 22, 0",
+      "cpe": "cpe:2.3:a:Simple_DirectMedia_Layer:Simple_DirectMedia_Layer:3\\,_4\\,_22\\,_0:*:*:*:*:*:*:*",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "pe-binary-package-cataloger"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "binary"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "pe-binary"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/Editor/SDL3.dll"
+        }
+      ]
+    },
+    {
+      "bom-ref": "6ba84adc2fb4921d",
+      "type": "application",
+      "name": "Simple DirectMedia Layer",
+      "version": "3, 4, 22, 0",
+      "cpe": "cpe:2.3:a:Simple_DirectMedia_Layer:Simple_DirectMedia_Layer:3\\,_4\\,_22\\,_0:*:*:*:*:*:*:*",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "pe-binary-package-cataloger"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "binary"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "pe-binary"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/Editor/TemplateDesign.dsn/SDL3.dll"
+        }
+      ]
+    },
+    {
+      "bom-ref": "084a4f71a497e51f",
+      "type": "application",
+      "name": "Simple DirectMedia Layer",
+      "version": "3, 4, 22, 0",
+      "cpe": "cpe:2.3:a:Simple_DirectMedia_Layer:Simple_DirectMedia_Layer:3\\,_4\\,_22\\,_0:*:*:*:*:*:*:*",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "pe-binary-package-cataloger"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "binary"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "pe-binary"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/Games/Classic/SDL3.dll"
+        }
+      ]
+    },
+    {
+      "bom-ref": "a28b3b91b6096fa8",
+      "type": "application",
+      "name": "Simple DirectMedia Layer",
+      "version": "3, 4, 22, 0",
+      "cpe": "cpe:2.3:a:Simple_DirectMedia_Layer:Simple_DirectMedia_Layer:3\\,_4\\,_22\\,_0:*:*:*:*:*:*:*",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "pe-binary-package-cataloger"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "binary"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "pe-binary"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/Games/Expanded/SDL3.dll"
+        }
+      ]
+    },
+    {
+      "bom-ref": "59556f53853ad448",
+      "type": "file",
+      "name": "/Designs/The Hollow Crypt.dsn/DungeonCraft.exe",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "51eb0371bf21e1cefa0ace13a03956b8e648e9d1"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "63b66ec52634b6109b2f4b76301cbb73ffcb14956eed61c584a2bb7b78282355"
+        }
+      ]
+    },
+    {
+      "bom-ref": "b72373565db79f8b",
+      "type": "file",
+      "name": "/Designs/The Hollow Crypt.dsn/SDL3.dll",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "3a06a4c1a32323c16a8d165c214895a7034d2d56"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "60ca56ab31709c5f764ca5fe722be09300f1c3f592679826566144b479e581de"
+        }
+      ]
+    },
+    {
+      "bom-ref": "a960bc73bccc2bcc",
+      "type": "file",
+      "name": "/Editor/DungeonCraftEditor.exe",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "2c1d8f637e9f529eb66f888c64b8e246681a29b8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "fa9ab6a37aaeddde7941ceaa9469844a17c91a578bd076a8d3e7c3ee8c276d53"
+        }
+      ]
+    },
+    {
+      "bom-ref": "1e790be213b7b916",
+      "type": "file",
+      "name": "/Editor/SDL3.dll",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "3a06a4c1a32323c16a8d165c214895a7034d2d56"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "60ca56ab31709c5f764ca5fe722be09300f1c3f592679826566144b479e581de"
+        }
+      ]
+    },
+    {
+      "bom-ref": "3cc8fb79ea3fa436",
+      "type": "file",
+      "name": "/Editor/TemplateDesign.dsn/DungeonCraft.exe",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "51eb0371bf21e1cefa0ace13a03956b8e648e9d1"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "63b66ec52634b6109b2f4b76301cbb73ffcb14956eed61c584a2bb7b78282355"
+        }
+      ]
+    },
+    {
+      "bom-ref": "a4348114cad1b8a0",
+      "type": "file",
+      "name": "/Editor/TemplateDesign.dsn/SDL3.dll",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "3a06a4c1a32323c16a8d165c214895a7034d2d56"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "60ca56ab31709c5f764ca5fe722be09300f1c3f592679826566144b479e581de"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ef28d8caa567fbf1",
+      "type": "file",
+      "name": "/Games/Classic/HollowCrypt.exe",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "51eb0371bf21e1cefa0ace13a03956b8e648e9d1"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "63b66ec52634b6109b2f4b76301cbb73ffcb14956eed61c584a2bb7b78282355"
+        }
+      ]
+    },
+    {
+      "bom-ref": "d4142fb3f978ffb4",
+      "type": "file",
+      "name": "/Games/Classic/SDL3.dll",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "3a06a4c1a32323c16a8d165c214895a7034d2d56"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "60ca56ab31709c5f764ca5fe722be09300f1c3f592679826566144b479e581de"
+        }
+      ]
+    },
+    {
+      "bom-ref": "3309b49809dbfc61",
+      "type": "file",
+      "name": "/Games/Expanded/HollowCrypt.exe",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "51eb0371bf21e1cefa0ace13a03956b8e648e9d1"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "63b66ec52634b6109b2f4b76301cbb73ffcb14956eed61c584a2bb7b78282355"
+        }
+      ]
+    },
+    {
+      "bom-ref": "6e1eacedc2d02f30",
+      "type": "file",
+      "name": "/Games/Expanded/SDL3.dll",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "3a06a4c1a32323c16a8d165c214895a7034d2d56"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "60ca56ab31709c5f764ca5fe722be09300f1c3f592679826566144b479e581de"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "author": "anchore",
+          "name": "syft",
+          "version": "1.57.2"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "1a54a22cc56c53aa",
+      "type": "file",
+      "name": "DungeonCraft-RC3-Player",
+      "version": "RC3"
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "6f327c10f6204b71",
+      "type": "application",
+      "name": "Dungeon Craft Engine",
+      "version": "5.2.1.0",
+      "cpe": "cpe:2.3:a:Dungeon_Craft_Engine:Dungeon_Craft_Engine:5.2.1.0:*:*:*:*:*:*:*",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "pe-binary-package-cataloger"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "binary"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "pe-binary"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/Games/Classic/HollowCrypt.exe"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ce02117e084bfc7c",
+      "type": "application",
+      "name": "Dungeon Craft Engine",
+      "version": "5.2.1.0",
+      "cpe": "cpe:2.3:a:Dungeon_Craft_Engine:Dungeon_Craft_Engine:5.2.1.0:*:*:*:*:*:*:*",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "pe-binary-package-cataloger"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "binary"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "pe-binary"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/Games/Expanded/HollowCrypt.exe"
+        }
+      ]
+    },
+    {
+      "bom-ref": "084a4f71a497e51f",
+      "type": "application",
+      "name": "Simple DirectMedia Layer",
+      "version": "3, 4, 22, 0",
+      "cpe": "cpe:2.3:a:Simple_DirectMedia_Layer:Simple_DirectMedia_Layer:3\\,_4\\,_22\\,_0:*:*:*:*:*:*:*",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "pe-binary-package-cataloger"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "binary"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "pe-binary"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/Games/Classic/SDL3.dll"
+        }
+      ]
+    },
+    {
+      "bom-ref": "a28b3b91b6096fa8",
+      "type": "application",
+      "name": "Simple DirectMedia Layer",
+      "version": "3, 4, 22, 0",
+      "cpe": "cpe:2.3:a:Simple_DirectMedia_Layer:Simple_DirectMedia_Layer:3\\,_4\\,_22\\,_0:*:*:*:*:*:*:*",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "pe-binary-package-cataloger"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "binary"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "pe-binary"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/Games/Expanded/SDL3.dll"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ef28d8caa567fbf1",
+      "type": "file",
+      "name": "/Games/Classic/HollowCrypt.exe",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "51eb0371bf21e1cefa0ace13a03956b8e648e9d1"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "63b66ec52634b6109b2f4b76301cbb73ffcb14956eed61c584a2bb7b78282355"
+        }
+      ]
+    },
+    {
+      "bom-ref": "d4142fb3f978ffb4",
+      "type": "file",
+      "name": "/Games/Classic/SDL3.dll",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "3a06a4c1a32323c16a8d165c214895a7034d2d56"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "60ca56ab31709c5f764ca5fe722be09300f1c3f592679826566144b479e581de"
+        }
+      ]
+    },
+    {
+      "bom-ref": "3309b49809dbfc61",
+      "type": "file",
+      "name": "/Games/Expanded/HollowCrypt.exe",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "51eb0371bf21e1cefa0ace13a03956b8e648e9d1"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "63b66ec52634b6109b2f4b76301cbb73ffcb14956eed61c584a2bb7b78282355"
+        }
+      ]
+    },
+    {
+      "bom-ref": "6e1eacedc2d02f30",
+      "type": "file",
+      "name": "/Games/Expanded/SDL3.dll",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "3a06a4c1a32323c16a8d165c214895a7034d2d56"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "60ca56ab31709c5f764ca5fe722be09300f1c3f592679826566144b479e581de"
+        }
+      ]
+    }
+  ]
+}
